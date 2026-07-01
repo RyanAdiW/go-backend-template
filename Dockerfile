@@ -1,0 +1,1 @@
+FROM --platform=linux/arm64 golang:1.25-alpine AS builder
